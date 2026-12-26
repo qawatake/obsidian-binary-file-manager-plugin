@@ -48,7 +48,7 @@ jobs:
         with:
           version: 2026.8.3
           install: true
-          cache: true
+          cache: false
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
       - name: Lint
