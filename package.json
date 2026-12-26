@@ -22,7 +22,7 @@
   "author": "qawatake",
   "license": "MIT",
   "devDependencies": {
-    "@biomejs/biome": "2.6.10",
+    "@biomejs/biome": "2.6.11",
     "@types/node": "24.19.5",
     "esbuild": "0.28.2",
     "obsidian": "1.16.0",
